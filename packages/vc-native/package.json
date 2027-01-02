@@ -21,7 +21,7 @@
   ],
   "devDependencies": {
     "@types/node": "22.19.19",
-    "glob": "10.2.3",
+    "glob": "15.0.14",
     "vitest": "4.1.10"
   }
 }
